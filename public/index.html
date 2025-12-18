@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Общий чат</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Общий чат</h1>
+      <section id="auth">
+        <form id="auth-form" class="card">
+          <div class="row">
+            <label class="field">
+              <div class="label">Email</div>
+              <input id="email" type="email" required />
+            </label>
+            <label class="field">
+              <div class="label">Пароль</div>
+              <input id="password" type="password" minlength="6" required />
+            </label>
+          </div>
+
+          <label class="field">
+            <div class="label">Имя (только для регистрации)</div>
+            <input id="name" type="text" />
+          </label>
+
+          <div class="row">
+            <button type="submit" data-action="login">Войти</button>
+            <button type="submit" data-action="register">Регистрация</button>
+          </div>
+
+          <div id="auth-error" class="error"></div>
+        </form>
+      </section>
+      <section id="app" class="hidden">
+        <div class="bar">
+          <div id="whoami" class="muted"></div>
+          <button id="logout" type="button">Выйти</button>
+        </div>
+
+        <div id="messages" class="messages"></div>
+
+        <form id="send" class="row">
+          <input id="text" type="text" placeholder="Сообщение..." required />
+          <button type="submit">Отправить</button>
+        </form>
+      </section>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>
